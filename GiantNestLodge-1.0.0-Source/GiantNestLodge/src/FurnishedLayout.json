@@ -1,0 +1,1955 @@
+{
+  "schema": 1,
+  "groundWindowDefaults": 1,
+  "scene": "Interior_GiantNestLodge",
+  "nodes": [
+    {
+      "solid": true,
+      "id": "add/0a25755b85484f9da76970e0907f7ffb",
+      "asset": "62f2c5eb6f1e9d64aa39e4c8a221e667",
+      "parent": "@room",
+      "changes": 519,
+      "added": true,
+      "active": true,
+      "pos": {
+        "x": -1.76887512,
+        "y": 4.0289917,
+        "z": 0.423339844
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "materials": null,
+      "drake": [
+        "a9450219aae734d41b1a2428a662ddcb"
+      ],
+      "light": null
+    },
+    {
+      "solid": true,
+      "id": "add/153b513738f5442d9f20032205cec11b",
+      "asset": "mesh09/eyJndWlkIjoiYmZmYTBkZWEwOWUxN2U0NGZiMDBiYTFjNzhkN2VjZTkiLCJuYW1lIjoiQm9vay4wMDIiLCJtYXRlcmlhbCI6ImE5NDUwMjE5YWFlNzM0ZDQxYjFhMjQyOGE2NjJkZGNiIiwidmVydGljZXMiOjE1Mywic3VibWVzaGVzIjoxLCJmaW5pc2hlcyI6WyJhOTQ1MDIxOWFhZTczNGQ0MWIxYTI0MjhhNjYyZGRjYiJdLCJzb3VyY2VGaW5pc2hlcyI6WyJhOTQ1MDIxOWFhZTczNGQ0MWIxYTI0MjhhNjYyZGRjYiJdLCJyYW5nZXMiOm51bGwsImluZGV4SGFzaCI6MCwidmVydGV4SGFzaCI6MCwibWF4WCI6MC4wLCJjZW50ZXIiOmZhbHNlfQ==",
+      "parent": "@room",
+      "changes": 519,
+      "added": true,
+      "active": true,
+      "pos": {
+        "x": -0.890380859,
+        "y": 5.34021,
+        "z": 0.32421875
+      },
+      "scale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "rot": {
+        "x": 0.5,
+        "y": -0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "materials": [
+        "asset:a9450219aae734d41b1a2428a662ddcb"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "solid": true,
+      "id": "add/281792ff7c14440796cae9ea33a8d3e4",
+      "asset": "e5bfa9db91ce56049973958831f5c3d0",
+      "parent": "@room",
+      "changes": 519,
+      "added": true,
+      "active": true,
+      "pos": {
+        "x": 0.369812,
+        "y": 7.298889,
+        "z": 9.14917
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": -0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "solid": true,
+      "id": "add/4e55d0de6cbf4eba81d22d6397489e4e",
+      "asset": "mesh09/eyJndWlkIjoiYjg5YzBlZjNlMDc5NjQ0NGJiYzIxYjU5YzAwMjAyY2IiLCJuYW1lIjoiTWVzaF9JdGVtX1BsYXRlXzAyIiwibWF0ZXJpYWwiOiIzZTRkMThlMWI2ZWQyY2M0NWIzNjQ4NTAyMzlkN2ViMyIsInZlcnRpY2VzIjo0ODAsInN1Ym1lc2hlcyI6MSwicmFuZ2VzIjpudWxsLCJpbmRleEhhc2giOjAsInZlcnRleEhhc2giOjAsIm1heFgiOjAuMCwiY2VudGVyIjpmYWxzZX0=",
+      "parent": "@room",
+      "changes": 519,
+      "added": true,
+      "active": true,
+      "pos": {
+        "x": 2.32014465,
+        "y": 1.11962891,
+        "z": 8.453125
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "solid": true,
+      "id": "add/8d08527920644c14948f1cc0d1da1cfa",
+      "asset": "mesh09/eyJndWlkIjoiYWI2N2U4MDQ4MGEyMmI1NDM4ZjdkOTU0Zjk5NjAyMTgiLCJuYW1lIjoiU01fQ3VwYm9hcmRfMDJfTE9EMCIsIm1hdGVyaWFsIjoiOTFmNzQ0MjgxZDE5Zjc1NDY4NTdmZGQxNjI5NWU1NjAiLCJ2ZXJ0aWNlcyI6NDAyLCJzdWJtZXNoZXMiOjEsImZpbmlzaGVzIjpbIjkxZjc0NDI4MWQxOWY3NTQ2ODU3ZmRkMTYyOTVlNTYwIl0sInNvdXJjZUZpbmlzaGVzIjpbbnVsbF0sInJhbmdlcyI6bnVsbCwiaW5kZXhIYXNoIjowLCJ2ZXJ0ZXhIYXNoIjowLCJtYXhYIjowLjAsImNlbnRlciI6ZmFsc2V9",
+      "parent": "@room",
+      "changes": 519,
+      "added": true,
+      "active": true,
+      "pos": {
+        "x": -1.4826355,
+        "y": 3.546936,
+        "z": 0.181396484
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": [
+        "asset:91f744281d19f7546857fdd16295e560"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/Alchemy station",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -3.0,
+        "y": 0.0,
+        "z": 5.699951
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_CandleStick_01_Lit[0]/Light_Int_CandleStick_01_Lit[0]/Light_Int_Candle_01_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_CandleStick_01_Lit[0]/Light_Int_CandleStick_01_Lit[0]/Light_Int_Candle_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.2525,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 1544.37146,
+        "range": 0.5,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_CandleStick_01_Lit[0]/Light_Int_CandleStick_01_Lit[0]/PointLight_Cookies[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_CandleStick_01_Lit[0]/Light_Int_CandleStick_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.029,
+        "y": 0.392,
+        "z": -0.01
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": -0.707106531,
+        "z": 0.0,
+        "w": 0.7071071
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 28951.07,
+        "range": 3.305049,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit[0]/Light_Int_Candle_01_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit[0]/Light_Int_Candle_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.2525,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 2122.49414,
+        "range": 0.5,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_01[0]/Light_Int_Candle_01_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_01[0]/Light_Int_Candle_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.2525,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 1833.43274,
+        "range": 0.5,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_02[0]/Light_Int_Candle_01_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_02[0]/Light_Int_Candle_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.2525,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 1319.95166,
+        "range": 0.5,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_03[0]/Light_Int_Candle_01_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_01_Lit_03[0]/Light_Int_Candle_01_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.2525,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 1319.95166,
+        "range": 0.5,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_02_Lit[0]/Light_Int_Candle_02_Lit[0]/Point%20Light_Single[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/Light_Ext_Candle_02_Lit[0]/Light_Int_Candle_02_Lit[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.1719,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 1915.18066,
+        "range": 0.508056641,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/VFX_Fire_Tiny[0]/PointLight_Fire[0]",
+      "asset": "93147b21bbbaef2489484e46abafdab6",
+      "parent": "location/Alchemy station/Prefab_Crafting_Table_04_Ext%28Clone%29[0]/VFX_Fire_Tiny[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.019,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 0.2264151,
+          "g": 0.220861524,
+          "b": 0.220861524,
+          "a": 1.0
+        },
+        "intensity": 9035.412,
+        "range": 0.05,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "location/Attic cabinet",
+      "asset": "086552ff91af7e04193b773089c1c558",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 1.72521973,
+        "y": 3.647766,
+        "z": 0.5197754
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.7071067,
+        "z": 0.0,
+        "w": -0.707106948
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/Attic cabinet/Prop_Furniture_Dresser_01_Debug%28Clone%29[0]/Collider[0]",
+      "asset": "086552ff91af7e04193b773089c1c558",
+      "parent": "location/Attic cabinet/Prop_Furniture_Dresser_01_Debug%28Clone%29[0]",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -0.067,
+        "y": 0.534,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.625,
+        "y": 1.0625,
+        "z": 1.55
+      },
+      "rot": {
+        "x": 0.0,
+        "y": -0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/Ground cabinet",
+      "asset": "086552ff91af7e04193b773089c1c558",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -2.904953,
+        "y": -0.00219726563,
+        "z": 0.419677734
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.71353966,
+        "z": 0.0,
+        "w": -0.70061487
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_02[0]/Prefab_Prop_Plate_01%28Clone%29[0]",
+      "asset": "72045d288d4f29d42a23d8a7333273a2",
+      "parent": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_02[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": [
+        "ffe2f15953d8cfe4b8022cf40bdc511d"
+      ],
+      "light": null
+    },
+    {
+      "id": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_02[0]/Prefab_Prop_Plate_01%28Clone%29[0]/Collider[0]",
+      "asset": "72045d288d4f29d42a23d8a7333273a2",
+      "parent": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_02[0]/Prefab_Prop_Plate_01%28Clone%29[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.8375,
+        "y": 0.6125,
+        "z": 0.7625
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_03[0]/Prefab_Prop_Plate_01%28Clone%29[0]",
+      "asset": "72045d288d4f29d42a23d8a7333273a2",
+      "parent": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_03[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": [
+        "ffe2f15953d8cfe4b8022cf40bdc511d"
+      ],
+      "light": null
+    },
+    {
+      "id": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_03[0]/Prefab_Prop_Plate_01%28Clone%29[0]/Collider[0]",
+      "asset": "72045d288d4f29d42a23d8a7333273a2",
+      "parent": "location/table/Housing_Visual_Table_02%28Clone%29[0]/GarbageItem_Plate_03[0]/Prefab_Prop_Plate_01%28Clone%29[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.8375,
+        "y": 0.6125,
+        "z": 0.7625
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "mesh/8d5b8bb475203bd44a6a0867b3174b9f/Candlelight[0]/VFX_Fire_NoSmoke%28Clone%29[0]/PointLight_Fire[0]",
+      "asset": "8d5b8bb475203bd44a6a0867b3174b9f",
+      "parent": "mesh/8d5b8bb475203bd44a6a0867b3174b9f/Candlelight[0]/VFX_Fire_NoSmoke%28Clone%29[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 347959.844,
+        "range": 10.0,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "prop/47147a42172ddc5429c402bc206ee16a/Light_Int_Bonfire_01_Lit%28Clone%29[0]/PointLight_Ambience[0]",
+      "asset": "47147a42172ddc5429c402bc206ee16a",
+      "parent": "prop/47147a42172ddc5429c402bc206ee16a/Light_Int_Bonfire_01_Lit%28Clone%29[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 1.686,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 345086.656,
+        "range": 9.539169,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "prop/47147a42172ddc5429c402bc206ee16a/Light_Int_Bonfire_01_Lit%28Clone%29[0]/PointLight_Shadow[0]",
+      "asset": "47147a42172ddc5429c402bc206ee16a",
+      "parent": "prop/47147a42172ddc5429c402bc206ee16a/Light_Int_Bonfire_01_Lit%28Clone%29[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 8.34465E-07,
+        "y": 0.116,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 118871.477,
+        "range": 3.0,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "prop/4e7eef9359a092e4696d4dc25c5d46ef",
+      "asset": "4e7eef9359a092e4696d4dc25c5d46ef",
+      "parent": "shell/Cooking%20hearth[0]",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 6.109476E-06,
+        "y": 1.26574707,
+        "z": 0.410117149
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/4e7eef9359a092e4696d4dc25c5d46ef/Prefab_Prop_Fireplace_Cauldron_01%28Clone%29[0]",
+      "asset": "4e7eef9359a092e4696d4dc25c5d46ef",
+      "parent": "prop/4e7eef9359a092e4696d4dc25c5d46ef",
+      "changes": 3,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.04638672,
+        "y": -0.8862915,
+        "z": -0.939697266
+      },
+      "scale": {
+        "x": 0.498625249,
+        "y": 0.498625249,
+        "z": 0.498625249
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": [
+        "dc8fb4dfc56bbd743a3b6de7c7834344"
+      ],
+      "light": null
+    },
+    {
+      "id": "prop/4e7eef9359a092e4696d4dc25c5d46ef/Prefab_Prop_Fireplace_Cauldron_01%28Clone%29[0]/VFX_Fire[0]",
+      "asset": "4e7eef9359a092e4696d4dc25c5d46ef",
+      "parent": "prop/4e7eef9359a092e4696d4dc25c5d46ef/Prefab_Prop_Fireplace_Cauldron_01%28Clone%29[0]",
+      "changes": 4,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": -0.074,
+        "y": 0.165,
+        "z": 0.036
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/4e7eef9359a092e4696d4dc25c5d46ef/Prefab_Prop_Fireplace_Cauldron_01%28Clone%29[0]/VFX_Fire[0]/PointLight_Fire[0]",
+      "asset": "4e7eef9359a092e4696d4dc25c5d46ef",
+      "parent": "prop/4e7eef9359a092e4696d4dc25c5d46ef/Prefab_Prop_Fireplace_Cauldron_01%28Clone%29[0]/VFX_Fire[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 347959.844,
+        "range": 10.0,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "prop/6142d90b6468f2844b3233d9b09d851c/Prop_Item_Fireplace_Wood_02%28Clone%29[0]",
+      "asset": "6142d90b6468f2844b3233d9b09d851c",
+      "parent": "prop/6142d90b6468f2844b3233d9b09d851c",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.85209656,
+        "y": 0.0618286133,
+        "z": -1.52050781
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.371139E-08
+      },
+      "materials": null,
+      "drake": [
+        "c13e110b936a32e4e8dc0210afca1be8",
+        "a1a22005c7f23904398c89e2c1a70237"
+      ],
+      "light": null
+    },
+    {
+      "id": "prop/a14276bc84b459e4ba05d09e73cf24ab",
+      "asset": "a14276bc84b459e4ba05d09e73cf24ab",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.55999756,
+        "y": 0.0,
+        "z": 0.5595703
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/ae2aa49966f976146b5ddbdb068c6027/VFX_Fire_NoSmoke%28Clone%29[0]/PointLight_Fire[0]",
+      "asset": "ae2aa49966f976146b5ddbdb068c6027",
+      "parent": "prop/ae2aa49966f976146b5ddbdb068c6027/VFX_Fire_NoSmoke%28Clone%29[0]",
+      "changes": 16,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": {
+        "enabled": true,
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "intensity": 347959.844,
+        "range": 10.0,
+        "spotAngle": 30.0,
+        "type": 2,
+        "shadows": 0
+      }
+    },
+    {
+      "id": "prop/e5bfa9db91ce56049973958831f5c3d0",
+      "asset": "e5bfa9db91ce56049973958831f5c3d0",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.27009583,
+        "y": 3.29949951,
+        "z": 9.25
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/f2e4b2e86f6231a44b17ce140d14b9df",
+      "asset": "f2e4b2e86f6231a44b17ce140d14b9df",
+      "parent": "@room",
+      "changes": 1,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -3.87001038,
+        "y": 0.760131836,
+        "z": 2.26708984
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "@room",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": -3.27999878,
+        "y": 0.0,
+        "z": 2.05004883
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": -0.142200813,
+        "y": -0.000276386738,
+        "z": -0.0132763982
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]/Collider_01[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]/Collider_02[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]/Collider_03[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]/Collider_04[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Colliders[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": null,
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]/Mesh_Furniture_Forlorn_Shelf_01[0]",
+      "asset": "fa2717552811b084bb49c2db2c9d9bc8",
+      "parent": "prop/fa2717552811b084bb49c2db2c9d9bc8/Prefab_Furniture_Forlorn_Shelf_01%28Clone%29[0]",
+      "changes": 68,
+      "added": false,
+      "active": false,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "materials": [
+        "Mat_Furniture_Forlorn_Shelf_01"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Above%20window[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -4.0,
+        "y": 4.330017,
+        "z": 3.5
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 3.81999969,
+        "z": 1.15999985
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Above%20window[1]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 4.0,
+        "y": 4.330017,
+        "z": 3.5
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 3.81999969,
+        "z": 1.15999985
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Attic%20floor[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 256,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -1.11000061,
+        "y": 3.55999756,
+        "z": 5.0
+      },
+      "scale": {
+        "x": 5.77999973,
+        "y": 0.18,
+        "z": 10.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        5.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Attic%20floor[1]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 256,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 3.75,
+        "y": 3.55999756,
+        "z": 5.0
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.18,
+        "z": 10.0
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        5.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Attic%20floor[2]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 256,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.63999939,
+        "y": 3.55999756,
+        "z": 1.19995117
+      },
+      "scale": {
+        "x": 1.72,
+        "y": 0.18,
+        "z": 2.39999986
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        5.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Attic%20floor[3]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 256,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.63999939,
+        "y": 3.55999756,
+        "z": 8.625
+      },
+      "scale": {
+        "x": 1.72,
+        "y": 0.18,
+        "z": 2.75
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        5.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Front%20wall[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -2.36500549,
+        "y": 3.119995,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 3.27,
+        "y": 6.24,
+        "z": 0.16
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Front%20wall[1]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 2.36500549,
+        "y": 3.119995,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 3.27,
+        "y": 6.24,
+        "z": 0.16
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Ground%20floor[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 256,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": -0.0999755859,
+        "z": 5.0
+      },
+      "scale": {
+        "x": 8.12,
+        "y": 0.2,
+        "z": 10.14
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        5.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Lintel[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 4.35998535,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.46,
+        "y": 3.75999975,
+        "z": 0.16
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Oak%20door[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 1.23498535,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.46,
+        "y": 2.47,
+        "z": 0.19
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:125fd06f1d1b9fb418941ff52c83583e"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Rear%20wall[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 0.0,
+        "y": 3.119995,
+        "z": 10.0
+      },
+      "scale": {
+        "x": 8.0,
+        "y": 6.24,
+        "z": 0.16
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Under%20window[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -4.0,
+        "y": 0.760009766,
+        "z": 3.5
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 1.52,
+        "z": 1.15999985
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Under%20window[1]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 4.0,
+        "y": 0.760009766,
+        "z": 3.5
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 1.52,
+        "z": 1.15999985
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Wall%20bay[0]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -4.0,
+        "y": 3.119995,
+        "z": 1.45996094
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 6.24,
+        "z": 2.92
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Wall%20bay[1]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": -4.0,
+        "y": 3.119995,
+        "z": 7.040039
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 6.24,
+        "z": 5.92
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Wall%20bay[2]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 4.0,
+        "y": 3.119995,
+        "z": 1.45996094
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 6.24,
+        "z": 2.92
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    },
+    {
+      "id": "shell/Wall%20bay[3]",
+      "asset": null,
+      "parent": "@room",
+      "changes": 264,
+      "added": false,
+      "active": true,
+      "pos": {
+        "x": 4.0,
+        "y": 3.119995,
+        "z": 7.040039
+      },
+      "scale": {
+        "x": 0.16,
+        "y": 6.24,
+        "z": 5.92
+      },
+      "rot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "uv": [
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "asset:3e4d18e1b6ed2cc45b364850239d7eb3"
+      ],
+      "drake": null,
+      "light": null
+    }
+  ]
+}
