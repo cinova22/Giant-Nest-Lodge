@@ -8,9 +8,7 @@ The release targets the Steam Mono game with BepInEx 5. For a fresh install, put
 
 ## Build and package on Windows
 
-Close the game. Extract the GiantNestLodge source folder beside Fall of Avalon.exe and run Install.cmd, or drag the game directory onto the script. It builds against the installed game and BepInEx references, verifies both embedded resources and checks for direct UnityExplorer and UniverseLib references before replacing the DLL. It backs up the previous plugin and prints the installed path and version.
-
-For Nexus Mods, archive only the resulting DLL under `BepInEx/plugins/GiantNestLodge.dll`. Complete VERIFICATION.md against that DLL before publishing.
+Close the game. Extract the GiantNestLodge source folder beside Fall of Avalon.exe and run Install.cmd, or drag the game directory onto the script. It builds against the installed game and BepInEx references, verifies both embedded resources and checks for direct UnityExplorer and UniverseLib references before replacing the DLL, it applicable. It backs up the previous plugin and prints the installed path and version.
 
 ## Changelog
 
